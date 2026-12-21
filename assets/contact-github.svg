@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="136" viewBox="0 0 256 136" role="img" aria-labelledby="github-title">
+  <title id="github-title">Visit Pandiyan's GitHub profile</title>
+  <rect width="256" height="136" fill="#D6DCE6"/>
+  <rect x="16" y="28" width="224" height="80" rx="16" fill="#3F0F3B"/>
+  <g transform="translate(61 53)" fill="none" stroke="#F6B830" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+    <path d="M5 8v14m0-5c12 0 19-2 19-9"/>
+    <circle cx="5" cy="5" r="3"/><circle cx="5" cy="25" r="3"/><circle cx="24" cy="5" r="3"/>
+  </g>
+  <text x="104" y="77" font-family="Arial, sans-serif" font-size="25" fill="#D6DCE6">GitHub</text>
+</svg>

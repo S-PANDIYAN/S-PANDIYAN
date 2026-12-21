@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="136" viewBox="0 0 256 136" role="img" aria-labelledby="linkedin-title">
+  <title id="linkedin-title">Connect with Pandiyan on LinkedIn</title>
+  <rect width="256" height="136" fill="#D6DCE6"/>
+  <rect x="16" y="28" width="224" height="80" rx="16" fill="#3F0F3B"/>
+  <g transform="translate(57 54)" fill="none" stroke="#F6B830" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+    <rect x="1" y="1" width="26" height="26" rx="4"/>
+    <path d="M7 12v9m6-9v9m0-6a4 4 0 0 1 8 0v6"/><circle cx="7" cy="7" r="1.4" fill="#F6B830" stroke="none"/>
+  </g>
+  <text x="99" y="77" font-family="Arial, sans-serif" font-size="25" fill="#D6DCE6">LinkedIn</text>
+</svg>

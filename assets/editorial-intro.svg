@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="364" viewBox="0 0 1024 364" role="img" aria-labelledby="intro-title intro-desc">
+  <title id="intro-title">Pandiyan S | AI Engineer &#183; Agentic AI &amp; RAG</title>
+  <desc id="intro-desc">I build AI agents that work together on complex tasks. I use retrieval to ground their answers in source documents.</desc>
+  <rect width="1024" height="364" fill="#D6DCE6"/>
+  <g fill="#3F0F3B" font-family="Georgia, 'Times New Roman', serif">
+    <text x="48" y="64" font-family="Arial, sans-serif" font-size="16" font-weight="bold" letter-spacing="3">HELLO, I'M</text>
+    <path d="M185 58H976" stroke="#3F0F3B" stroke-opacity="0.45"/>
+    <circle cx="976" cy="58" r="4" fill="#F6B830"/>
+    <text x="42" y="171" font-size="102">PANDIYAN S</text>
+    <text x="48" y="226" font-size="34" font-style="italic">AI Engineer &#183; Agentic AI &amp; RAG</text>
+    <text x="48" y="290" font-family="Arial, sans-serif" font-size="23">
+      <tspan>I build AI agents that work together on complex tasks.</tspan>
+      <tspan x="48" dy="34">I use retrieval to ground their answers in source documents.</tspan>
+    </text>
+  </g>
+</svg>

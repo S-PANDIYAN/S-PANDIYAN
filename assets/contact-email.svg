@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="136" viewBox="0 0 256 136" role="img" aria-labelledby="email-title">
+  <title id="email-title">Email Pandiyan</title>
+  <rect width="256" height="136" fill="#D6DCE6"/>
+  <rect x="16" y="28" width="224" height="80" rx="16" fill="#3F0F3B"/>
+  <g transform="translate(74 54)" fill="none" stroke="#F6B830" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+    <rect x="1" y="4" width="28" height="20" rx="3"/>
+    <path d="m2 6 13 10L28 6"/>
+  </g>
+  <text x="117" y="77" font-family="Arial, sans-serif" font-size="25" fill="#D6DCE6">Email</text>
+</svg>

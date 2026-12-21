@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="136" viewBox="0 0 256 136" role="img" aria-labelledby="portfolio-title">
+  <title id="portfolio-title">Explore Pandiyan's portfolio</title>
+  <rect width="256" height="136" fill="#D6DCE6"/>
+  <rect x="16" y="28" width="224" height="80" rx="16" fill="#F6B830"/>
+  <g transform="translate(37 54)" fill="none" stroke="#3F0F3B" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+    <rect x="1" y="8" width="28" height="18" rx="3"/>
+    <path d="M9 8V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3M1 14q14 7 28 0m-14 2v4"/>
+  </g>
+  <text x="78" y="77" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#3F0F3B">View portfolio</text>
+</svg>

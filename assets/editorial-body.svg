@@ -1,0 +1,1178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="482" viewBox="0 0 1024 482" role="img" aria-labelledby="title desc">
+  <title id="title">Pandiyan S | GitHub Stats</title>
+  <desc id="desc">GitHub contribution year: 2025-12-22 to 2026-12-21. Languages ranked by primary language across owned public non-fork repositories.</desc>
+  <style>
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes reveal { from { opacity: 0 } }
+  .day { animation: reveal 360ms ease-out var(--delay) 1 backwards }
+}</style>
+  <rect x="0" y="0" width="1024" height="482" fill="#D6DCE6" />
+  <text x="12" y="32" fill="#3F0F3B" font-size="28" font-family="Georgia, serif" font-style="italic">GitHub Stats</text>
+  <text x="1012" y="30" fill="#3F0F3B" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">22 Dec 2025  /  21 Dec 2026</text>
+  <rect x="0" y="48" width="1024" height="210" fill="#3F0F3B" rx="4" />
+  <text x="16" y="74" fill="#F6B830" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1">01   /   CONTRIBUTION CALENDAR</text>
+  <text x="1008" y="74" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">@S-PANDIYAN</text>
+  <text x="16" y="121" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sun</text>
+  <text x="16" y="138" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Mon</text>
+  <text x="16" y="155" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Tue</text>
+  <text x="16" y="172" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Wed</text>
+  <text x="16" y="189" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Thu</text>
+  <text x="16" y="206" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Fri</text>
+  <text x="16" y="223" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sat</text>
+  <rect x="56" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:0ms" opacity=".22">
+    <title>2025-12-22: activity level 0/4</title>
+  </rect>
+  <rect x="56" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:0ms" opacity=".22">
+    <title>2025-12-23: activity level 0/4</title>
+  </rect>
+  <rect x="56" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:0ms" opacity=".42">
+    <title>2025-12-24: activity level 1/4</title>
+  </rect>
+  <rect x="56" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:0ms" opacity=".22">
+    <title>2025-12-25: activity level 0/4</title>
+  </rect>
+  <rect x="56" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:0ms" opacity=".22">
+    <title>2025-12-26: activity level 0/4</title>
+  </rect>
+  <rect x="56" y="211" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:0ms" opacity=".42">
+    <title>2025-12-27: activity level 1/4</title>
+  </rect>
+  <rect x="74" y="109" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:9ms" opacity=".42">
+    <title>2025-12-28: activity level 1/4</title>
+  </rect>
+  <rect x="74" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:9ms" opacity=".42">
+    <title>2025-12-29: activity level 1/4</title>
+  </rect>
+  <rect x="74" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:9ms" opacity=".42">
+    <title>2025-12-30: activity level 1/4</title>
+  </rect>
+  <rect x="74" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:9ms" opacity=".42">
+    <title>2025-12-31: activity level 1/4</title>
+  </rect>
+  <text x="74" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jan</text>
+  <rect x="74" y="177" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:9ms" opacity=".42">
+    <title>2026-01-01: activity level 1/4</title>
+  </rect>
+  <rect x="74" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:9ms" opacity=".22">
+    <title>2026-01-02: activity level 0/4</title>
+  </rect>
+  <rect x="74" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:9ms" opacity=".22">
+    <title>2026-01-03: activity level 0/4</title>
+  </rect>
+  <rect x="92" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:18ms" opacity=".22">
+    <title>2026-01-04: activity level 0/4</title>
+  </rect>
+  <rect x="92" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:18ms" opacity=".42">
+    <title>2026-01-05: activity level 1/4</title>
+  </rect>
+  <rect x="92" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:18ms" opacity=".42">
+    <title>2026-01-06: activity level 1/4</title>
+  </rect>
+  <rect x="92" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:18ms" opacity=".22">
+    <title>2026-01-07: activity level 0/4</title>
+  </rect>
+  <rect x="92" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:18ms" opacity=".22">
+    <title>2026-01-08: activity level 0/4</title>
+  </rect>
+  <rect x="92" y="194" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:18ms" opacity=".62">
+    <title>2026-01-09: activity level 2/4</title>
+  </rect>
+  <rect x="92" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:18ms" opacity=".22">
+    <title>2026-01-10: activity level 0/4</title>
+  </rect>
+  <rect x="110" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:27ms" opacity=".22">
+    <title>2026-01-11: activity level 0/4</title>
+  </rect>
+  <rect x="110" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:27ms" opacity=".22">
+    <title>2026-01-12: activity level 0/4</title>
+  </rect>
+  <rect x="110" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:27ms" opacity=".22">
+    <title>2026-01-13: activity level 0/4</title>
+  </rect>
+  <rect x="110" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:27ms" opacity=".22">
+    <title>2026-01-14: activity level 0/4</title>
+  </rect>
+  <rect x="110" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:27ms" opacity=".22">
+    <title>2026-01-15: activity level 0/4</title>
+  </rect>
+  <rect x="110" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:27ms" opacity=".22">
+    <title>2026-01-16: activity level 0/4</title>
+  </rect>
+  <rect x="110" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:27ms" opacity=".22">
+    <title>2026-01-17: activity level 0/4</title>
+  </rect>
+  <rect x="128" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:36ms" opacity=".22">
+    <title>2026-01-18: activity level 0/4</title>
+  </rect>
+  <rect x="128" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:36ms" opacity=".22">
+    <title>2026-01-19: activity level 0/4</title>
+  </rect>
+  <rect x="128" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:36ms" opacity=".22">
+    <title>2026-01-20: activity level 0/4</title>
+  </rect>
+  <rect x="128" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:36ms" opacity=".42">
+    <title>2026-01-21: activity level 1/4</title>
+  </rect>
+  <rect x="128" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:36ms" opacity=".22">
+    <title>2026-01-22: activity level 0/4</title>
+  </rect>
+  <rect x="128" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:36ms" opacity=".22">
+    <title>2026-01-23: activity level 0/4</title>
+  </rect>
+  <rect x="128" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:36ms" opacity=".22">
+    <title>2026-01-24: activity level 0/4</title>
+  </rect>
+  <rect x="146" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:45ms" opacity=".22">
+    <title>2026-01-25: activity level 0/4</title>
+  </rect>
+  <rect x="146" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:45ms" opacity=".22">
+    <title>2026-01-26: activity level 0/4</title>
+  </rect>
+  <rect x="146" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:45ms" opacity=".22">
+    <title>2026-01-27: activity level 0/4</title>
+  </rect>
+  <rect x="146" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:45ms" opacity=".22">
+    <title>2026-01-28: activity level 0/4</title>
+  </rect>
+  <rect x="146" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:45ms" opacity=".22">
+    <title>2026-01-29: activity level 0/4</title>
+  </rect>
+  <rect x="146" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:45ms" opacity=".22">
+    <title>2026-01-30: activity level 0/4</title>
+  </rect>
+  <rect x="146" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:45ms" opacity=".22">
+    <title>2026-01-31: activity level 0/4</title>
+  </rect>
+  <text x="164" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Feb</text>
+  <rect x="164" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:54ms" opacity=".22">
+    <title>2026-02-01: activity level 0/4</title>
+  </rect>
+  <rect x="164" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:54ms" opacity=".42">
+    <title>2026-02-02: activity level 1/4</title>
+  </rect>
+  <rect x="164" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:54ms" opacity=".22">
+    <title>2026-02-03: activity level 0/4</title>
+  </rect>
+  <rect x="164" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:54ms" opacity=".22">
+    <title>2026-02-04: activity level 0/4</title>
+  </rect>
+  <rect x="164" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:54ms" opacity=".22">
+    <title>2026-02-05: activity level 0/4</title>
+  </rect>
+  <rect x="164" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:54ms" opacity=".22">
+    <title>2026-02-06: activity level 0/4</title>
+  </rect>
+  <rect x="164" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:54ms" opacity=".22">
+    <title>2026-02-07: activity level 0/4</title>
+  </rect>
+  <rect x="182" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:63ms" opacity=".22">
+    <title>2026-02-08: activity level 0/4</title>
+  </rect>
+  <rect x="182" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:63ms" opacity=".22">
+    <title>2026-02-09: activity level 0/4</title>
+  </rect>
+  <rect x="182" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:63ms" opacity=".22">
+    <title>2026-02-10: activity level 0/4</title>
+  </rect>
+  <rect x="182" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:63ms" opacity=".22">
+    <title>2026-02-11: activity level 0/4</title>
+  </rect>
+  <rect x="182" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:63ms" opacity=".22">
+    <title>2026-02-12: activity level 0/4</title>
+  </rect>
+  <rect x="182" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:63ms" opacity=".22">
+    <title>2026-02-13: activity level 0/4</title>
+  </rect>
+  <rect x="182" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:63ms" opacity=".22">
+    <title>2026-02-14: activity level 0/4</title>
+  </rect>
+  <rect x="200" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:72ms" opacity=".22">
+    <title>2026-02-15: activity level 0/4</title>
+  </rect>
+  <rect x="200" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:72ms" opacity=".22">
+    <title>2026-02-16: activity level 0/4</title>
+  </rect>
+  <rect x="200" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:72ms" opacity=".22">
+    <title>2026-02-17: activity level 0/4</title>
+  </rect>
+  <rect x="200" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:72ms" opacity=".22">
+    <title>2026-02-18: activity level 0/4</title>
+  </rect>
+  <rect x="200" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:72ms" opacity=".22">
+    <title>2026-02-19: activity level 0/4</title>
+  </rect>
+  <rect x="200" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:72ms" opacity=".22">
+    <title>2026-02-20: activity level 0/4</title>
+  </rect>
+  <rect x="200" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:72ms" opacity=".22">
+    <title>2026-02-21: activity level 0/4</title>
+  </rect>
+  <rect x="218" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:81ms" opacity=".22">
+    <title>2026-02-22: activity level 0/4</title>
+  </rect>
+  <rect x="218" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:81ms" opacity=".22">
+    <title>2026-02-23: activity level 0/4</title>
+  </rect>
+  <rect x="218" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:81ms" opacity=".22">
+    <title>2026-02-24: activity level 0/4</title>
+  </rect>
+  <rect x="218" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:81ms" opacity=".22">
+    <title>2026-02-25: activity level 0/4</title>
+  </rect>
+  <rect x="218" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:81ms" opacity=".22">
+    <title>2026-02-26: activity level 0/4</title>
+  </rect>
+  <rect x="218" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:81ms" opacity=".22">
+    <title>2026-02-27: activity level 0/4</title>
+  </rect>
+  <rect x="218" y="211" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:81ms" opacity=".82">
+    <title>2026-02-28: activity level 3/4</title>
+  </rect>
+  <text x="236" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Mar</text>
+  <rect x="236" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:90ms" opacity=".22">
+    <title>2026-03-01: activity level 0/4</title>
+  </rect>
+  <rect x="236" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:90ms" opacity=".22">
+    <title>2026-03-02: activity level 0/4</title>
+  </rect>
+  <rect x="236" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:90ms" opacity=".22">
+    <title>2026-03-03: activity level 0/4</title>
+  </rect>
+  <rect x="236" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:90ms" opacity=".22">
+    <title>2026-03-04: activity level 0/4</title>
+  </rect>
+  <rect x="236" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:90ms" opacity=".22">
+    <title>2026-03-05: activity level 0/4</title>
+  </rect>
+  <rect x="236" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:90ms" opacity=".22">
+    <title>2026-03-06: activity level 0/4</title>
+  </rect>
+  <rect x="236" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:90ms" opacity=".22">
+    <title>2026-03-07: activity level 0/4</title>
+  </rect>
+  <rect x="254" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:99ms" opacity=".22">
+    <title>2026-03-08: activity level 0/4</title>
+  </rect>
+  <rect x="254" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:99ms" opacity=".22">
+    <title>2026-03-09: activity level 0/4</title>
+  </rect>
+  <rect x="254" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:99ms" opacity=".22">
+    <title>2026-03-10: activity level 0/4</title>
+  </rect>
+  <rect x="254" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:99ms" opacity=".22">
+    <title>2026-03-11: activity level 0/4</title>
+  </rect>
+  <rect x="254" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:99ms" opacity=".22">
+    <title>2026-03-12: activity level 0/4</title>
+  </rect>
+  <rect x="254" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:99ms" opacity=".22">
+    <title>2026-03-13: activity level 0/4</title>
+  </rect>
+  <rect x="254" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:99ms" opacity=".22">
+    <title>2026-03-14: activity level 0/4</title>
+  </rect>
+  <rect x="272" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:108ms" opacity=".22">
+    <title>2026-03-15: activity level 0/4</title>
+  </rect>
+  <rect x="272" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:108ms" opacity=".22">
+    <title>2026-03-16: activity level 0/4</title>
+  </rect>
+  <rect x="272" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:108ms" opacity=".22">
+    <title>2026-03-17: activity level 0/4</title>
+  </rect>
+  <rect x="272" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:108ms" opacity=".22">
+    <title>2026-03-18: activity level 0/4</title>
+  </rect>
+  <rect x="272" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:108ms" opacity=".22">
+    <title>2026-03-19: activity level 0/4</title>
+  </rect>
+  <rect x="272" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:108ms" opacity=".22">
+    <title>2026-03-20: activity level 0/4</title>
+  </rect>
+  <rect x="272" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:108ms" opacity=".22">
+    <title>2026-03-21: activity level 0/4</title>
+  </rect>
+  <rect x="290" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:117ms" opacity=".22">
+    <title>2026-03-22: activity level 0/4</title>
+  </rect>
+  <rect x="290" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:117ms" opacity=".22">
+    <title>2026-03-23: activity level 0/4</title>
+  </rect>
+  <rect x="290" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:117ms" opacity=".22">
+    <title>2026-03-24: activity level 0/4</title>
+  </rect>
+  <rect x="290" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:117ms" opacity=".22">
+    <title>2026-03-25: activity level 0/4</title>
+  </rect>
+  <rect x="290" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:117ms" opacity=".22">
+    <title>2026-03-26: activity level 0/4</title>
+  </rect>
+  <rect x="290" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:117ms" opacity=".22">
+    <title>2026-03-27: activity level 0/4</title>
+  </rect>
+  <rect x="290" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:117ms" opacity=".22">
+    <title>2026-03-28: activity level 0/4</title>
+  </rect>
+  <rect x="308" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:126ms" opacity=".22">
+    <title>2026-03-29: activity level 0/4</title>
+  </rect>
+  <rect x="308" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:126ms" opacity=".22">
+    <title>2026-03-30: activity level 0/4</title>
+  </rect>
+  <rect x="308" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:126ms" opacity=".22">
+    <title>2026-03-31: activity level 0/4</title>
+  </rect>
+  <text x="308" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Apr</text>
+  <rect x="308" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:126ms" opacity=".22">
+    <title>2026-04-01: activity level 0/4</title>
+  </rect>
+  <rect x="308" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:126ms" opacity=".22">
+    <title>2026-04-02: activity level 0/4</title>
+  </rect>
+  <rect x="308" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:126ms" opacity=".22">
+    <title>2026-04-03: activity level 0/4</title>
+  </rect>
+  <rect x="308" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:126ms" opacity=".22">
+    <title>2026-04-04: activity level 0/4</title>
+  </rect>
+  <rect x="326" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:135ms" opacity=".22">
+    <title>2026-04-05: activity level 0/4</title>
+  </rect>
+  <rect x="326" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:135ms" opacity=".22">
+    <title>2026-04-06: activity level 0/4</title>
+  </rect>
+  <rect x="326" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:135ms" opacity=".62">
+    <title>2026-04-07: activity level 2/4</title>
+  </rect>
+  <rect x="326" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:135ms" opacity=".42">
+    <title>2026-04-08: activity level 1/4</title>
+  </rect>
+  <rect x="326" y="177" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:135ms" opacity=".42">
+    <title>2026-04-09: activity level 1/4</title>
+  </rect>
+  <rect x="326" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:135ms" opacity=".22">
+    <title>2026-04-10: activity level 0/4</title>
+  </rect>
+  <rect x="326" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:135ms" opacity=".22">
+    <title>2026-04-11: activity level 0/4</title>
+  </rect>
+  <rect x="344" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:144ms" opacity=".22">
+    <title>2026-04-12: activity level 0/4</title>
+  </rect>
+  <rect x="344" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:144ms" opacity=".22">
+    <title>2026-04-13: activity level 0/4</title>
+  </rect>
+  <rect x="344" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:144ms" opacity=".22">
+    <title>2026-04-14: activity level 0/4</title>
+  </rect>
+  <rect x="344" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:144ms" opacity=".22">
+    <title>2026-04-15: activity level 0/4</title>
+  </rect>
+  <rect x="344" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:144ms" opacity=".22">
+    <title>2026-04-16: activity level 0/4</title>
+  </rect>
+  <rect x="344" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:144ms" opacity=".22">
+    <title>2026-04-17: activity level 0/4</title>
+  </rect>
+  <rect x="344" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:144ms" opacity=".22">
+    <title>2026-04-18: activity level 0/4</title>
+  </rect>
+  <rect x="362" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:153ms" opacity=".22">
+    <title>2026-04-19: activity level 0/4</title>
+  </rect>
+  <rect x="362" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:153ms" opacity=".22">
+    <title>2026-04-20: activity level 0/4</title>
+  </rect>
+  <rect x="362" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:153ms" opacity=".22">
+    <title>2026-04-21: activity level 0/4</title>
+  </rect>
+  <rect x="362" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:153ms" opacity=".22">
+    <title>2026-04-22: activity level 0/4</title>
+  </rect>
+  <rect x="362" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:153ms" opacity=".22">
+    <title>2026-04-23: activity level 0/4</title>
+  </rect>
+  <rect x="362" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:153ms" opacity=".22">
+    <title>2026-04-24: activity level 0/4</title>
+  </rect>
+  <rect x="362" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:153ms" opacity=".22">
+    <title>2026-04-25: activity level 0/4</title>
+  </rect>
+  <rect x="380" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:162ms" opacity=".22">
+    <title>2026-04-26: activity level 0/4</title>
+  </rect>
+  <rect x="380" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:162ms" opacity=".42">
+    <title>2026-04-27: activity level 1/4</title>
+  </rect>
+  <rect x="380" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:162ms" opacity=".22">
+    <title>2026-04-28: activity level 0/4</title>
+  </rect>
+  <rect x="380" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:162ms" opacity=".22">
+    <title>2026-04-29: activity level 0/4</title>
+  </rect>
+  <rect x="380" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:162ms" opacity=".22">
+    <title>2026-04-30: activity level 0/4</title>
+  </rect>
+  <text x="380" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">May</text>
+  <rect x="380" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:162ms" opacity=".22">
+    <title>2026-05-01: activity level 0/4</title>
+  </rect>
+  <rect x="380" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:162ms" opacity=".22">
+    <title>2026-05-02: activity level 0/4</title>
+  </rect>
+  <rect x="398" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:171ms" opacity=".22">
+    <title>2026-05-03: activity level 0/4</title>
+  </rect>
+  <rect x="398" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:171ms" opacity=".22">
+    <title>2026-05-04: activity level 0/4</title>
+  </rect>
+  <rect x="398" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:171ms" opacity=".22">
+    <title>2026-05-05: activity level 0/4</title>
+  </rect>
+  <rect x="398" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:171ms" opacity=".22">
+    <title>2026-05-06: activity level 0/4</title>
+  </rect>
+  <rect x="398" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:171ms" opacity=".22">
+    <title>2026-05-07: activity level 0/4</title>
+  </rect>
+  <rect x="398" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:171ms" opacity=".22">
+    <title>2026-05-08: activity level 0/4</title>
+  </rect>
+  <rect x="398" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:171ms" opacity=".22">
+    <title>2026-05-09: activity level 0/4</title>
+  </rect>
+  <rect x="416" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:180ms" opacity=".22">
+    <title>2026-05-10: activity level 0/4</title>
+  </rect>
+  <rect x="416" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:180ms" opacity=".22">
+    <title>2026-05-11: activity level 0/4</title>
+  </rect>
+  <rect x="416" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:180ms" opacity=".22">
+    <title>2026-05-12: activity level 0/4</title>
+  </rect>
+  <rect x="416" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:180ms" opacity=".22">
+    <title>2026-05-13: activity level 0/4</title>
+  </rect>
+  <rect x="416" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:180ms" opacity=".22">
+    <title>2026-05-14: activity level 0/4</title>
+  </rect>
+  <rect x="416" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:180ms" opacity=".22">
+    <title>2026-05-15: activity level 0/4</title>
+  </rect>
+  <rect x="416" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:180ms" opacity=".22">
+    <title>2026-05-16: activity level 0/4</title>
+  </rect>
+  <rect x="434" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:189ms" opacity=".22">
+    <title>2026-05-17: activity level 0/4</title>
+  </rect>
+  <rect x="434" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:189ms" opacity=".22">
+    <title>2026-05-18: activity level 0/4</title>
+  </rect>
+  <rect x="434" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:189ms" opacity=".22">
+    <title>2026-05-19: activity level 0/4</title>
+  </rect>
+  <rect x="434" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:189ms" opacity=".42">
+    <title>2026-05-20: activity level 1/4</title>
+  </rect>
+  <rect x="434" y="177" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:189ms" opacity=".42">
+    <title>2026-05-21: activity level 1/4</title>
+  </rect>
+  <rect x="434" y="194" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:189ms" opacity=".42">
+    <title>2026-05-22: activity level 1/4</title>
+  </rect>
+  <rect x="434" y="211" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:189ms" opacity=".42">
+    <title>2026-05-23: activity level 1/4</title>
+  </rect>
+  <rect x="452" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:198ms" opacity=".22">
+    <title>2026-05-24: activity level 0/4</title>
+  </rect>
+  <rect x="452" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:198ms" opacity=".42">
+    <title>2026-05-25: activity level 1/4</title>
+  </rect>
+  <rect x="452" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:198ms" opacity=".42">
+    <title>2026-05-26: activity level 1/4</title>
+  </rect>
+  <rect x="452" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:198ms" opacity=".42">
+    <title>2026-05-27: activity level 1/4</title>
+  </rect>
+  <rect x="452" y="177" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:198ms" opacity=".42">
+    <title>2026-05-28: activity level 1/4</title>
+  </rect>
+  <rect x="452" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:198ms" opacity=".22">
+    <title>2026-05-29: activity level 0/4</title>
+  </rect>
+  <rect x="452" y="211" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:198ms" opacity=".42">
+    <title>2026-05-30: activity level 1/4</title>
+  </rect>
+  <rect x="470" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:207ms" opacity=".22">
+    <title>2026-05-31: activity level 0/4</title>
+  </rect>
+  <text x="470" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jun</text>
+  <rect x="470" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:207ms" opacity=".42">
+    <title>2026-06-01: activity level 1/4</title>
+  </rect>
+  <rect x="470" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:207ms" opacity=".42">
+    <title>2026-06-02: activity level 1/4</title>
+  </rect>
+  <rect x="470" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:207ms" opacity=".22">
+    <title>2026-06-03: activity level 0/4</title>
+  </rect>
+  <rect x="470" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:207ms" opacity=".22">
+    <title>2026-06-04: activity level 0/4</title>
+  </rect>
+  <rect x="470" y="194" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:207ms" opacity=".42">
+    <title>2026-06-05: activity level 1/4</title>
+  </rect>
+  <rect x="470" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:207ms" opacity=".22">
+    <title>2026-06-06: activity level 0/4</title>
+  </rect>
+  <rect x="488" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:216ms" opacity=".22">
+    <title>2026-06-07: activity level 0/4</title>
+  </rect>
+  <rect x="488" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:216ms" opacity=".22">
+    <title>2026-06-08: activity level 0/4</title>
+  </rect>
+  <rect x="488" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:216ms" opacity=".22">
+    <title>2026-06-09: activity level 0/4</title>
+  </rect>
+  <rect x="488" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:216ms" opacity=".22">
+    <title>2026-06-10: activity level 0/4</title>
+  </rect>
+  <rect x="488" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:216ms" opacity=".22">
+    <title>2026-06-11: activity level 0/4</title>
+  </rect>
+  <rect x="488" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:216ms" opacity=".22">
+    <title>2026-06-12: activity level 0/4</title>
+  </rect>
+  <rect x="488" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:216ms" opacity=".22">
+    <title>2026-06-13: activity level 0/4</title>
+  </rect>
+  <rect x="506" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:225ms" opacity=".22">
+    <title>2026-06-14: activity level 0/4</title>
+  </rect>
+  <rect x="506" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:225ms" opacity=".22">
+    <title>2026-06-15: activity level 0/4</title>
+  </rect>
+  <rect x="506" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:225ms" opacity=".42">
+    <title>2026-06-16: activity level 1/4</title>
+  </rect>
+  <rect x="506" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:225ms" opacity=".22">
+    <title>2026-06-17: activity level 0/4</title>
+  </rect>
+  <rect x="506" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:225ms" opacity=".22">
+    <title>2026-06-18: activity level 0/4</title>
+  </rect>
+  <rect x="506" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:225ms" opacity=".22">
+    <title>2026-06-19: activity level 0/4</title>
+  </rect>
+  <rect x="506" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:225ms" opacity=".22">
+    <title>2026-06-20: activity level 0/4</title>
+  </rect>
+  <rect x="524" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:234ms" opacity=".22">
+    <title>2026-06-21: activity level 0/4</title>
+  </rect>
+  <rect x="524" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:234ms" opacity=".22">
+    <title>2026-06-22: activity level 0/4</title>
+  </rect>
+  <rect x="524" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:234ms" opacity=".22">
+    <title>2026-06-23: activity level 0/4</title>
+  </rect>
+  <rect x="524" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:234ms" opacity=".22">
+    <title>2026-06-24: activity level 0/4</title>
+  </rect>
+  <rect x="524" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:234ms" opacity=".22">
+    <title>2026-06-25: activity level 0/4</title>
+  </rect>
+  <rect x="524" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:234ms" opacity=".22">
+    <title>2026-06-26: activity level 0/4</title>
+  </rect>
+  <rect x="524" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:234ms" opacity=".22">
+    <title>2026-06-27: activity level 0/4</title>
+  </rect>
+  <rect x="542" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:243ms" opacity=".22">
+    <title>2026-06-28: activity level 0/4</title>
+  </rect>
+  <rect x="542" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:243ms" opacity=".22">
+    <title>2026-06-29: activity level 0/4</title>
+  </rect>
+  <rect x="542" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:243ms" opacity=".22">
+    <title>2026-06-30: activity level 0/4</title>
+  </rect>
+  <text x="542" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jul</text>
+  <rect x="542" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:243ms" opacity=".22">
+    <title>2026-07-01: activity level 0/4</title>
+  </rect>
+  <rect x="542" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:243ms" opacity=".22">
+    <title>2026-07-02: activity level 0/4</title>
+  </rect>
+  <rect x="542" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:243ms" opacity=".22">
+    <title>2026-07-03: activity level 0/4</title>
+  </rect>
+  <rect x="542" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:243ms" opacity=".22">
+    <title>2026-07-04: activity level 0/4</title>
+  </rect>
+  <rect x="560" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:252ms" opacity=".22">
+    <title>2026-07-05: activity level 0/4</title>
+  </rect>
+  <rect x="560" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:252ms" opacity=".22">
+    <title>2026-07-06: activity level 0/4</title>
+  </rect>
+  <rect x="560" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:252ms" opacity=".62">
+    <title>2026-07-07: activity level 2/4</title>
+  </rect>
+  <rect x="560" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:252ms" opacity=".42">
+    <title>2026-07-08: activity level 1/4</title>
+  </rect>
+  <rect x="560" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:252ms" opacity=".22">
+    <title>2026-07-09: activity level 0/4</title>
+  </rect>
+  <rect x="560" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:252ms" opacity=".22">
+    <title>2026-07-10: activity level 0/4</title>
+  </rect>
+  <rect x="560" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:252ms" opacity=".22">
+    <title>2026-07-11: activity level 0/4</title>
+  </rect>
+  <rect x="578" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:261ms" opacity=".22">
+    <title>2026-07-12: activity level 0/4</title>
+  </rect>
+  <rect x="578" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:261ms" opacity=".22">
+    <title>2026-07-13: activity level 0/4</title>
+  </rect>
+  <rect x="578" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:261ms" opacity=".42">
+    <title>2026-07-14: activity level 1/4</title>
+  </rect>
+  <rect x="578" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:261ms" opacity=".22">
+    <title>2026-07-15: activity level 0/4</title>
+  </rect>
+  <rect x="578" y="177" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:261ms" opacity="1">
+    <title>2026-07-16: activity level 4/4</title>
+  </rect>
+  <rect x="578" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:261ms" opacity=".22">
+    <title>2026-07-17: activity level 0/4</title>
+  </rect>
+  <rect x="578" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:261ms" opacity=".22">
+    <title>2026-07-18: activity level 0/4</title>
+  </rect>
+  <rect x="596" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:270ms" opacity=".22">
+    <title>2026-07-19: activity level 0/4</title>
+  </rect>
+  <rect x="596" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:270ms" opacity=".42">
+    <title>2026-07-20: activity level 1/4</title>
+  </rect>
+  <rect x="596" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:270ms" opacity=".22">
+    <title>2026-07-21: activity level 0/4</title>
+  </rect>
+  <rect x="596" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:270ms" opacity=".22">
+    <title>2026-07-22: activity level 0/4</title>
+  </rect>
+  <rect x="596" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:270ms" opacity=".22">
+    <title>2026-07-23: activity level 0/4</title>
+  </rect>
+  <rect x="596" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:270ms" opacity=".22">
+    <title>2026-07-24: activity level 0/4</title>
+  </rect>
+  <rect x="596" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:270ms" opacity=".22">
+    <title>2026-07-25: activity level 0/4</title>
+  </rect>
+  <rect x="614" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:279ms" opacity=".22">
+    <title>2026-07-26: activity level 0/4</title>
+  </rect>
+  <rect x="614" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:279ms" opacity=".22">
+    <title>2026-07-27: activity level 0/4</title>
+  </rect>
+  <rect x="614" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:279ms" opacity=".22">
+    <title>2026-07-28: activity level 0/4</title>
+  </rect>
+  <rect x="614" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:279ms" opacity=".22">
+    <title>2026-07-29: activity level 0/4</title>
+  </rect>
+  <rect x="614" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:279ms" opacity=".22">
+    <title>2026-07-30: activity level 0/4</title>
+  </rect>
+  <rect x="614" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:279ms" opacity=".22">
+    <title>2026-07-31: activity level 0/4</title>
+  </rect>
+  <text x="614" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Aug</text>
+  <rect x="614" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:279ms" opacity=".22">
+    <title>2026-08-01: activity level 0/4</title>
+  </rect>
+  <rect x="632" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:288ms" opacity=".22">
+    <title>2026-08-02: activity level 0/4</title>
+  </rect>
+  <rect x="632" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:288ms" opacity=".42">
+    <title>2026-08-03: activity level 1/4</title>
+  </rect>
+  <rect x="632" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:288ms" opacity=".42">
+    <title>2026-08-04: activity level 1/4</title>
+  </rect>
+  <rect x="632" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:288ms" opacity=".22">
+    <title>2026-08-05: activity level 0/4</title>
+  </rect>
+  <rect x="632" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:288ms" opacity=".22">
+    <title>2026-08-06: activity level 0/4</title>
+  </rect>
+  <rect x="632" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:288ms" opacity=".22">
+    <title>2026-08-07: activity level 0/4</title>
+  </rect>
+  <rect x="632" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:288ms" opacity=".22">
+    <title>2026-08-08: activity level 0/4</title>
+  </rect>
+  <rect x="650" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:297ms" opacity=".22">
+    <title>2026-08-09: activity level 0/4</title>
+  </rect>
+  <rect x="650" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:297ms" opacity=".22">
+    <title>2026-08-10: activity level 0/4</title>
+  </rect>
+  <rect x="650" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:297ms" opacity=".22">
+    <title>2026-08-11: activity level 0/4</title>
+  </rect>
+  <rect x="650" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:297ms" opacity=".22">
+    <title>2026-08-12: activity level 0/4</title>
+  </rect>
+  <rect x="650" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:297ms" opacity=".22">
+    <title>2026-08-13: activity level 0/4</title>
+  </rect>
+  <rect x="650" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:297ms" opacity=".22">
+    <title>2026-08-14: activity level 0/4</title>
+  </rect>
+  <rect x="650" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:297ms" opacity=".22">
+    <title>2026-08-15: activity level 0/4</title>
+  </rect>
+  <rect x="668" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:306ms" opacity=".22">
+    <title>2026-08-16: activity level 0/4</title>
+  </rect>
+  <rect x="668" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:306ms" opacity=".22">
+    <title>2026-08-17: activity level 0/4</title>
+  </rect>
+  <rect x="668" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:306ms" opacity=".22">
+    <title>2026-08-18: activity level 0/4</title>
+  </rect>
+  <rect x="668" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:306ms" opacity=".22">
+    <title>2026-08-19: activity level 0/4</title>
+  </rect>
+  <rect x="668" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:306ms" opacity=".22">
+    <title>2026-08-20: activity level 0/4</title>
+  </rect>
+  <rect x="668" y="194" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:306ms" opacity=".42">
+    <title>2026-08-21: activity level 1/4</title>
+  </rect>
+  <rect x="668" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:306ms" opacity=".22">
+    <title>2026-08-22: activity level 0/4</title>
+  </rect>
+  <rect x="686" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:315ms" opacity=".22">
+    <title>2026-08-23: activity level 0/4</title>
+  </rect>
+  <rect x="686" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:315ms" opacity=".62">
+    <title>2026-08-24: activity level 2/4</title>
+  </rect>
+  <rect x="686" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:315ms" opacity=".82">
+    <title>2026-08-25: activity level 3/4</title>
+  </rect>
+  <rect x="686" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:315ms" opacity=".42">
+    <title>2026-08-26: activity level 1/4</title>
+  </rect>
+  <rect x="686" y="177" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:315ms" opacity=".42">
+    <title>2026-08-27: activity level 1/4</title>
+  </rect>
+  <rect x="686" y="194" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:315ms" opacity=".42">
+    <title>2026-08-28: activity level 1/4</title>
+  </rect>
+  <rect x="686" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:315ms" opacity=".22">
+    <title>2026-08-29: activity level 0/4</title>
+  </rect>
+  <rect x="704" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:324ms" opacity=".22">
+    <title>2026-08-30: activity level 0/4</title>
+  </rect>
+  <rect x="704" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:324ms" opacity=".22">
+    <title>2026-08-31: activity level 0/4</title>
+  </rect>
+  <text x="704" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sep</text>
+  <rect x="704" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:324ms" opacity=".42">
+    <title>2026-09-01: activity level 1/4</title>
+  </rect>
+  <rect x="704" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:324ms" opacity=".22">
+    <title>2026-09-02: activity level 0/4</title>
+  </rect>
+  <rect x="704" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:324ms" opacity=".22">
+    <title>2026-09-03: activity level 0/4</title>
+  </rect>
+  <rect x="704" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:324ms" opacity=".22">
+    <title>2026-09-04: activity level 0/4</title>
+  </rect>
+  <rect x="704" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:324ms" opacity=".22">
+    <title>2026-09-05: activity level 0/4</title>
+  </rect>
+  <rect x="722" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:333ms" opacity=".22">
+    <title>2026-09-06: activity level 0/4</title>
+  </rect>
+  <rect x="722" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:333ms" opacity=".22">
+    <title>2026-09-07: activity level 0/4</title>
+  </rect>
+  <rect x="722" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:333ms" opacity=".22">
+    <title>2026-09-08: activity level 0/4</title>
+  </rect>
+  <rect x="722" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:333ms" opacity=".22">
+    <title>2026-09-09: activity level 0/4</title>
+  </rect>
+  <rect x="722" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:333ms" opacity=".22">
+    <title>2026-09-10: activity level 0/4</title>
+  </rect>
+  <rect x="722" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:333ms" opacity=".22">
+    <title>2026-09-11: activity level 0/4</title>
+  </rect>
+  <rect x="722" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:333ms" opacity=".22">
+    <title>2026-09-12: activity level 0/4</title>
+  </rect>
+  <rect x="740" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:342ms" opacity=".22">
+    <title>2026-09-13: activity level 0/4</title>
+  </rect>
+  <rect x="740" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:342ms" opacity=".22">
+    <title>2026-09-14: activity level 0/4</title>
+  </rect>
+  <rect x="740" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:342ms" opacity=".22">
+    <title>2026-09-15: activity level 0/4</title>
+  </rect>
+  <rect x="740" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:342ms" opacity=".22">
+    <title>2026-09-16: activity level 0/4</title>
+  </rect>
+  <rect x="740" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:342ms" opacity=".22">
+    <title>2026-09-17: activity level 0/4</title>
+  </rect>
+  <rect x="740" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:342ms" opacity=".22">
+    <title>2026-09-18: activity level 0/4</title>
+  </rect>
+  <rect x="740" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:342ms" opacity=".22">
+    <title>2026-09-19: activity level 0/4</title>
+  </rect>
+  <rect x="758" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:351ms" opacity=".22">
+    <title>2026-09-20: activity level 0/4</title>
+  </rect>
+  <rect x="758" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:351ms" opacity=".22">
+    <title>2026-09-21: activity level 0/4</title>
+  </rect>
+  <rect x="758" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:351ms" opacity=".22">
+    <title>2026-09-22: activity level 0/4</title>
+  </rect>
+  <rect x="758" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:351ms" opacity=".22">
+    <title>2026-09-23: activity level 0/4</title>
+  </rect>
+  <rect x="758" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:351ms" opacity=".22">
+    <title>2026-09-24: activity level 0/4</title>
+  </rect>
+  <rect x="758" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:351ms" opacity=".22">
+    <title>2026-09-25: activity level 0/4</title>
+  </rect>
+  <rect x="758" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:351ms" opacity=".22">
+    <title>2026-09-26: activity level 0/4</title>
+  </rect>
+  <rect x="776" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:360ms" opacity=".22">
+    <title>2026-09-27: activity level 0/4</title>
+  </rect>
+  <rect x="776" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:360ms" opacity=".22">
+    <title>2026-09-28: activity level 0/4</title>
+  </rect>
+  <rect x="776" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:360ms" opacity=".22">
+    <title>2026-09-29: activity level 0/4</title>
+  </rect>
+  <rect x="776" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:360ms" opacity=".22">
+    <title>2026-09-30: activity level 0/4</title>
+  </rect>
+  <text x="776" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Oct</text>
+  <rect x="776" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:360ms" opacity=".22">
+    <title>2026-10-01: activity level 0/4</title>
+  </rect>
+  <rect x="776" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:360ms" opacity=".22">
+    <title>2026-10-02: activity level 0/4</title>
+  </rect>
+  <rect x="776" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:360ms" opacity=".22">
+    <title>2026-10-03: activity level 0/4</title>
+  </rect>
+  <rect x="794" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:369ms" opacity=".22">
+    <title>2026-10-04: activity level 0/4</title>
+  </rect>
+  <rect x="794" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:369ms" opacity=".22">
+    <title>2026-10-05: activity level 0/4</title>
+  </rect>
+  <rect x="794" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:369ms" opacity=".22">
+    <title>2026-10-06: activity level 0/4</title>
+  </rect>
+  <rect x="794" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:369ms" opacity=".22">
+    <title>2026-10-07: activity level 0/4</title>
+  </rect>
+  <rect x="794" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:369ms" opacity=".22">
+    <title>2026-10-08: activity level 0/4</title>
+  </rect>
+  <rect x="794" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:369ms" opacity=".22">
+    <title>2026-10-09: activity level 0/4</title>
+  </rect>
+  <rect x="794" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:369ms" opacity=".22">
+    <title>2026-10-10: activity level 0/4</title>
+  </rect>
+  <rect x="812" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:378ms" opacity=".22">
+    <title>2026-10-11: activity level 0/4</title>
+  </rect>
+  <rect x="812" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:378ms" opacity=".22">
+    <title>2026-10-12: activity level 0/4</title>
+  </rect>
+  <rect x="812" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:378ms" opacity=".22">
+    <title>2026-10-13: activity level 0/4</title>
+  </rect>
+  <rect x="812" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:378ms" opacity=".22">
+    <title>2026-10-14: activity level 0/4</title>
+  </rect>
+  <rect x="812" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:378ms" opacity=".22">
+    <title>2026-10-15: activity level 0/4</title>
+  </rect>
+  <rect x="812" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:378ms" opacity=".22">
+    <title>2026-10-16: activity level 0/4</title>
+  </rect>
+  <rect x="812" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:378ms" opacity=".22">
+    <title>2026-10-17: activity level 0/4</title>
+  </rect>
+  <rect x="830" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:387ms" opacity=".22">
+    <title>2026-10-18: activity level 0/4</title>
+  </rect>
+  <rect x="830" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:387ms" opacity=".22">
+    <title>2026-10-19: activity level 0/4</title>
+  </rect>
+  <rect x="830" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:387ms" opacity=".22">
+    <title>2026-10-20: activity level 0/4</title>
+  </rect>
+  <rect x="830" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:387ms" opacity=".22">
+    <title>2026-10-21: activity level 0/4</title>
+  </rect>
+  <rect x="830" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:387ms" opacity=".22">
+    <title>2026-10-22: activity level 0/4</title>
+  </rect>
+  <rect x="830" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:387ms" opacity=".22">
+    <title>2026-10-23: activity level 0/4</title>
+  </rect>
+  <rect x="830" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:387ms" opacity=".22">
+    <title>2026-10-24: activity level 0/4</title>
+  </rect>
+  <rect x="848" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:396ms" opacity=".22">
+    <title>2026-10-25: activity level 0/4</title>
+  </rect>
+  <rect x="848" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:396ms" opacity=".22">
+    <title>2026-10-26: activity level 0/4</title>
+  </rect>
+  <rect x="848" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:396ms" opacity=".42">
+    <title>2026-10-27: activity level 1/4</title>
+  </rect>
+  <rect x="848" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:396ms" opacity=".22">
+    <title>2026-10-28: activity level 0/4</title>
+  </rect>
+  <rect x="848" y="177" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:396ms" opacity=".42">
+    <title>2026-10-29: activity level 1/4</title>
+  </rect>
+  <rect x="848" y="194" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:396ms" opacity=".42">
+    <title>2026-10-30: activity level 1/4</title>
+  </rect>
+  <rect x="848" y="211" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:396ms" opacity=".82">
+    <title>2026-10-31: activity level 3/4</title>
+  </rect>
+  <text x="866" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Nov</text>
+  <rect x="866" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:405ms" opacity=".22">
+    <title>2026-11-01: activity level 0/4</title>
+  </rect>
+  <rect x="866" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:405ms" opacity=".22">
+    <title>2026-11-02: activity level 0/4</title>
+  </rect>
+  <rect x="866" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:405ms" opacity=".42">
+    <title>2026-11-03: activity level 1/4</title>
+  </rect>
+  <rect x="866" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:405ms" opacity=".22">
+    <title>2026-11-04: activity level 0/4</title>
+  </rect>
+  <rect x="866" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:405ms" opacity=".22">
+    <title>2026-11-05: activity level 0/4</title>
+  </rect>
+  <rect x="866" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:405ms" opacity=".22">
+    <title>2026-11-06: activity level 0/4</title>
+  </rect>
+  <rect x="866" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:405ms" opacity=".22">
+    <title>2026-11-07: activity level 0/4</title>
+  </rect>
+  <rect x="884" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:414ms" opacity=".22">
+    <title>2026-11-08: activity level 0/4</title>
+  </rect>
+  <rect x="884" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:414ms" opacity=".22">
+    <title>2026-11-09: activity level 0/4</title>
+  </rect>
+  <rect x="884" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:414ms" opacity=".22">
+    <title>2026-11-10: activity level 0/4</title>
+  </rect>
+  <rect x="884" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:414ms" opacity=".22">
+    <title>2026-11-11: activity level 0/4</title>
+  </rect>
+  <rect x="884" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:414ms" opacity=".22">
+    <title>2026-11-12: activity level 0/4</title>
+  </rect>
+  <rect x="884" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:414ms" opacity=".22">
+    <title>2026-11-13: activity level 0/4</title>
+  </rect>
+  <rect x="884" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:414ms" opacity=".22">
+    <title>2026-11-14: activity level 0/4</title>
+  </rect>
+  <rect x="902" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:423ms" opacity=".22">
+    <title>2026-11-15: activity level 0/4</title>
+  </rect>
+  <rect x="902" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:423ms" opacity=".22">
+    <title>2026-11-16: activity level 0/4</title>
+  </rect>
+  <rect x="902" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:423ms" opacity=".42">
+    <title>2026-11-17: activity level 1/4</title>
+  </rect>
+  <rect x="902" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:423ms" opacity=".22">
+    <title>2026-11-18: activity level 0/4</title>
+  </rect>
+  <rect x="902" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:423ms" opacity=".22">
+    <title>2026-11-19: activity level 0/4</title>
+  </rect>
+  <rect x="902" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:423ms" opacity=".22">
+    <title>2026-11-20: activity level 0/4</title>
+  </rect>
+  <rect x="902" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:423ms" opacity=".22">
+    <title>2026-11-21: activity level 0/4</title>
+  </rect>
+  <rect x="920" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:432ms" opacity=".22">
+    <title>2026-11-22: activity level 0/4</title>
+  </rect>
+  <rect x="920" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:432ms" opacity=".22">
+    <title>2026-11-23: activity level 0/4</title>
+  </rect>
+  <rect x="920" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:432ms" opacity=".22">
+    <title>2026-11-24: activity level 0/4</title>
+  </rect>
+  <rect x="920" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:432ms" opacity=".22">
+    <title>2026-11-25: activity level 0/4</title>
+  </rect>
+  <rect x="920" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:432ms" opacity=".22">
+    <title>2026-11-26: activity level 0/4</title>
+  </rect>
+  <rect x="920" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:432ms" opacity=".22">
+    <title>2026-11-27: activity level 0/4</title>
+  </rect>
+  <rect x="920" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:432ms" opacity=".22">
+    <title>2026-11-28: activity level 0/4</title>
+  </rect>
+  <rect x="938" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:441ms" opacity=".22">
+    <title>2026-11-29: activity level 0/4</title>
+  </rect>
+  <rect x="938" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:441ms" opacity=".22">
+    <title>2026-11-30: activity level 0/4</title>
+  </rect>
+  <text x="938" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Dec</text>
+  <rect x="938" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:441ms" opacity=".22">
+    <title>2026-12-01: activity level 0/4</title>
+  </rect>
+  <rect x="938" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:441ms" opacity=".42">
+    <title>2026-12-02: activity level 1/4</title>
+  </rect>
+  <rect x="938" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:441ms" opacity=".22">
+    <title>2026-12-03: activity level 0/4</title>
+  </rect>
+  <rect x="938" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:441ms" opacity=".22">
+    <title>2026-12-04: activity level 0/4</title>
+  </rect>
+  <rect x="938" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:441ms" opacity=".22">
+    <title>2026-12-05: activity level 0/4</title>
+  </rect>
+  <rect x="956" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:450ms" opacity=".22">
+    <title>2026-12-06: activity level 0/4</title>
+  </rect>
+  <rect x="956" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:450ms" opacity=".22">
+    <title>2026-12-07: activity level 0/4</title>
+  </rect>
+  <rect x="956" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:450ms" opacity=".22">
+    <title>2026-12-08: activity level 0/4</title>
+  </rect>
+  <rect x="956" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:450ms" opacity=".22">
+    <title>2026-12-09: activity level 0/4</title>
+  </rect>
+  <rect x="956" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:450ms" opacity=".22">
+    <title>2026-12-10: activity level 0/4</title>
+  </rect>
+  <rect x="956" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:450ms" opacity=".22">
+    <title>2026-12-11: activity level 0/4</title>
+  </rect>
+  <rect x="956" y="211" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:450ms" opacity=".42">
+    <title>2026-12-12: activity level 1/4</title>
+  </rect>
+  <rect x="974" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:459ms" opacity=".22">
+    <title>2026-12-13: activity level 0/4</title>
+  </rect>
+  <rect x="974" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:459ms" opacity=".22">
+    <title>2026-12-14: activity level 0/4</title>
+  </rect>
+  <rect x="974" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:459ms" opacity=".22">
+    <title>2026-12-15: activity level 0/4</title>
+  </rect>
+  <rect x="974" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:459ms" opacity=".22">
+    <title>2026-12-16: activity level 0/4</title>
+  </rect>
+  <rect x="974" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:459ms" opacity=".22">
+    <title>2026-12-17: activity level 0/4</title>
+  </rect>
+  <rect x="974" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:459ms" opacity=".22">
+    <title>2026-12-18: activity level 0/4</title>
+  </rect>
+  <rect x="974" y="211" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:459ms" opacity="1">
+    <title>2026-12-19: activity level 4/4</title>
+  </rect>
+  <rect x="992" y="109" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:468ms" opacity=".42">
+    <title>2026-12-20: activity level 1/4</title>
+  </rect>
+  <rect x="992" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:468ms" opacity=".42">
+    <title>2026-12-21: activity level 1/4</title>
+  </rect>
+  <text x="843" y="246" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Less</text>
+  <rect x="878" y="234" width="14" height="14" fill="#D6DCE6" rx="2" opacity=".22" />
+  <rect x="896" y="234" width="14" height="14" fill="#F6B830" rx="2" opacity=".42" />
+  <rect x="914" y="234" width="14" height="14" fill="#F6B830" rx="2" opacity=".62" />
+  <rect x="932" y="234" width="14" height="14" fill="#F6B830" rx="2" opacity=".82" />
+  <rect x="950" y="234" width="14" height="14" fill="#F6B830" rx="2" opacity="1" />
+  <text x="973" y="246" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">More</text>
+  <rect x="12" y="270" width="308" height="200" fill="#D6DCE6" stroke="#3F0F3B" rx="4" />
+  <text x="28" y="298" fill="#3F0F3B" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1">02   /   PUBLIC TOTALS</text>
+  <rect x="328" y="270" width="268" height="200" fill="#D6DCE6" stroke="#3F0F3B" rx="4" />
+  <text x="344" y="298" fill="#3F0F3B" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1">03   /   STREAKS</text>
+  <rect x="604" y="270" width="408" height="200" fill="#D6DCE6" stroke="#3F0F3B" rx="4" />
+  <text x="620" y="298" fill="#3F0F3B" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1">04   /   TOP LANGUAGES</text>
+  <text x="28" y="336" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Repositories</text>
+  <text x="304" y="336" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">40</text>
+  <rect x="28" y="346" width="276" height="1" fill="#3F0F3B" opacity=".2" />
+  <text x="28" y="373" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Stars</text>
+  <text x="304" y="373" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">0</text>
+  <rect x="28" y="383" width="276" height="1" fill="#3F0F3B" opacity=".2" />
+  <text x="28" y="410" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Forks</text>
+  <text x="304" y="410" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">1</text>
+  <rect x="28" y="420" width="276" height="1" fill="#3F0F3B" opacity=".2" />
+  <text x="28" y="447" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Year commits</text>
+  <text x="304" y="447" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">Unavailable</text>
+  <text x="344" y="332" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Current</text>
+  <text x="344" y="364" fill="#3F0F3B" font-size="27" font-family="Georgia, serif" font-style="italic">3 days</text>
+  <text x="344" y="410" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Longest in window</text>
+  <text x="344" y="442" fill="#3F0F3B" font-size="27" font-family="Georgia, serif" font-style="italic">6 days</text>
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#3F0F3B" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="41.176471 58.823529" stroke-dashoffset="0.000000" />
+  <rect x="742" y="321" width="10" height="10" fill="#3F0F3B" />
+  <text x="760" y="331" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Python</text>
+  <text x="996" y="331" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">41.2%</text>
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#A66C29" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-41.176471" />
+  <rect x="742" y="344" width="10" height="10" fill="#A66C29" />
+  <text x="760" y="354" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">HTML</text>
+  <text x="996" y="354" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#596E96" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-55.882353" />
+  <rect x="742" y="367" width="10" height="10" fill="#596E96" />
+  <text x="760" y="377" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">JavaScript</text>
+  <text x="996" y="377" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#926385" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-70.588235" />
+  <rect x="742" y="390" width="10" height="10" fill="#926385" />
+  <text x="760" y="400" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jupyter Notebook</text>
+  <text x="996" y="400" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#62766A" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-85.294118" />
+  <rect x="742" y="413" width="10" height="10" fill="#62766A" />
+  <text x="760" y="423" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Other</text>
+  <text x="996" y="423" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
+  <text x="620" y="453" fill="#3F0F3B" font-size="12" font-family="Arial, Helvetica, sans-serif" font-style="normal">By classified non-fork repo count</text>
+</svg>

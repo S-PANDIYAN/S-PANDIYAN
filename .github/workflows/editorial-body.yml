@@ -1,0 +1,27 @@
+name: Refresh editorial body
+on:
+  schedule:
+    - cron: '27 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate profile body
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 assets/build_editorial_body.py
+      - name: Publish changed SVG
+        run: |
+          git add -- assets/editorial-body.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh editorial profile body'
+            git push
+          fi

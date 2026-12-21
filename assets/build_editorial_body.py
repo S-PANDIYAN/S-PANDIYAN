@@ -33,12 +33,20 @@ class CalendarParser(HTMLParser):
 
 
 def repositories():
+    headers = {'Accept': 'application/vnd.github+json'}
+    if os.getenv('GITHUB_TOKEN'):
+        headers['Authorization'] = 'Bearer ' + os.environ['GITHUB_TOKEN']
+
+    def account(path):
+        with urlopen(Request(f'https://api.github.com/users/{USER}{path}', headers=headers), timeout=45) as response:
+            return json.load(response)
+
     counts = Counter()
-    total = stars = forks = 0
+    total = account('')['public_repos']
+    stars = forks = 0
     page = 1
     while True:
-        repos = json.loads(public(f'https://api.github.com/users/{USER}/repos?per_page=100&page={page}'))
-        total += len(repos)
+        repos = account(f'/repos?type=owner&per_page=100&page={page}')
         stars += sum(r['stargazers_count'] for r in repos)
         forks += sum(r['forks_count'] for r in repos)
         counts.update(r['language'] for r in repos if not r['fork'] and r['language'])
@@ -132,7 +140,7 @@ def render(start, end, days, commits, totals, langs):
         rect(x, 270, width, 200, PAPER, stroke=PLUM, rx='4')
         text(x+16, 298, title, 17, **heading)
 
-    for i, (label, value) in enumerate(zip(('Repositories', 'Stars', 'Forks', 'Year commits'), (*totals, commits))):
+    for i, (label, value) in enumerate(zip(('Public repos', 'Stars', 'Forks', 'Year commits'), (*totals, commits))):
         y = 336+i*37
         text(28, y, label, 18)
         text(304, y, 'Unavailable' if value is None else f'{value:,}', 17 if value is None else 22,

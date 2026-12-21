@@ -1,7 +1,7 @@
 name: Refresh editorial body
 on:
   schedule:
-    - cron: '27 4 * * *'
+    - cron: '27 * * * *'
   workflow_dispatch:
 
 permissions:

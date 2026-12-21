@@ -1139,7 +1139,7 @@
   <text x="344" y="298" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1" font-weight="bold">03   /   STREAKS</text>
   <rect x="604" y="270" width="408" height="200" fill="#D6DCE6" stroke="#3F0F3B" rx="4" />
   <text x="620" y="298" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1" font-weight="bold">04   /   TOP LANGUAGES</text>
-  <text x="28" y="336" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Repositories</text>
+  <text x="28" y="336" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Public repos</text>
   <text x="304" y="336" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">40</text>
   <rect x="28" y="346" width="276" height="1" fill="#3F0F3B" opacity=".2" />
   <text x="28" y="373" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Stars</text>

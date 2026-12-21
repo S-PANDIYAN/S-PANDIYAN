@@ -1,2 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="116" viewBox="0 0 320 116" role="img" aria-label="AgentMesh: Five AI agents review a codebase.">
-<rect width="320" height="116" rx="6" fill="#3F0F3B"/><g stroke="#F6B830" fill="#3F0F3B" stroke-width="2"><path d="m22 45 11-20 12 20z"/><circle cx="33" cy="25" r="4"/><circle cx="22" cy="45" r="4"/><circle cx="45" cy="45" r="4"/></g><text x="58" y="46" fill="#D6DCE6" font-family="Georgia,serif" font-size="25">AgentMesh</text><path d="M20 64h280" stroke="#D6DCE6" opacity=".25"/><text x="20" y="92" fill="#D6DCE6" font-family="Arial,sans-serif" font-size="15">Five AI agents review a codebase.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="148" viewBox="0 0 320 148" role="img" aria-labelledby="title desc">
+  <title id="title">02. AgentMesh</title>
+  <desc id="desc">Five AI agents review a codebase.</desc>
+  <rect width="320" height="148" fill="#D6DCE6"/>
+  <g fill="#3F0F3B" font-family="Arial, sans-serif">
+    <text x="20" y="31" font-size="18" font-weight="bold">02</text>
+    <path d="M54 25.5H300" stroke="#3F0F3B" stroke-opacity=".35"/>
+    <text x="20" y="76" font-family="Georgia, serif" font-size="30">AgentMesh</text>
+    <text x="20" y="106" font-size="19">Five AI agents review<tspan x="20" y="129">a codebase.</tspan></text>
+  </g>
+</svg>

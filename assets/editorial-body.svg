@@ -8,17 +8,17 @@
 }</style>
   <rect x="0" y="0" width="1024" height="482" fill="#D6DCE6" />
   <text x="12" y="32" fill="#3F0F3B" font-size="28" font-family="Georgia, serif" font-style="italic">GitHub Stats</text>
-  <text x="1012" y="30" fill="#3F0F3B" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">22 Dec 2025  /  21 Dec 2026</text>
+  <text x="1012" y="30" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">22 Dec 2025  /  21 Dec 2026</text>
   <rect x="0" y="48" width="1024" height="210" fill="#3F0F3B" rx="4" />
-  <text x="16" y="74" fill="#F6B830" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1">01   /   CONTRIBUTION CALENDAR</text>
-  <text x="1008" y="74" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">@S-PANDIYAN</text>
-  <text x="16" y="121" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sun</text>
-  <text x="16" y="138" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Mon</text>
-  <text x="16" y="155" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Tue</text>
-  <text x="16" y="172" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Wed</text>
-  <text x="16" y="189" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Thu</text>
-  <text x="16" y="206" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Fri</text>
-  <text x="16" y="223" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sat</text>
+  <text x="16" y="74" fill="#F6B830" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1" font-weight="bold">01   /   CONTRIBUTION CALENDAR</text>
+  <text x="1008" y="74" fill="#FFF9F1" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">@S-PANDIYAN</text>
+  <text x="12" y="122" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sun</text>
+  <text x="12" y="139" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Mon</text>
+  <text x="12" y="156" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Tue</text>
+  <text x="12" y="173" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Wed</text>
+  <text x="12" y="190" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Thu</text>
+  <text x="12" y="207" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Fri</text>
+  <text x="12" y="224" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sat</text>
   <rect x="56" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:0ms" opacity=".22">
     <title>2025-12-22: activity level 0/4</title>
   </rect>
@@ -49,7 +49,7 @@
   <rect x="74" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:9ms" opacity=".42">
     <title>2025-12-31: activity level 1/4</title>
   </rect>
-  <text x="74" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jan</text>
+  <text x="74" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jan</text>
   <rect x="74" y="177" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:9ms" opacity=".42">
     <title>2026-01-01: activity level 1/4</title>
   </rect>
@@ -143,7 +143,7 @@
   <rect x="146" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:45ms" opacity=".22">
     <title>2026-01-31: activity level 0/4</title>
   </rect>
-  <text x="164" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Feb</text>
+  <text x="164" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Feb</text>
   <rect x="164" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:54ms" opacity=".22">
     <title>2026-02-01: activity level 0/4</title>
   </rect>
@@ -228,7 +228,7 @@
   <rect x="218" y="211" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:81ms" opacity=".82">
     <title>2026-02-28: activity level 3/4</title>
   </rect>
-  <text x="236" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Mar</text>
+  <text x="236" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Mar</text>
   <rect x="236" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:90ms" opacity=".22">
     <title>2026-03-01: activity level 0/4</title>
   </rect>
@@ -322,7 +322,7 @@
   <rect x="308" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:126ms" opacity=".22">
     <title>2026-03-31: activity level 0/4</title>
   </rect>
-  <text x="308" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Apr</text>
+  <text x="308" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Apr</text>
   <rect x="308" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:126ms" opacity=".22">
     <title>2026-04-01: activity level 0/4</title>
   </rect>
@@ -413,7 +413,7 @@
   <rect x="380" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:162ms" opacity=".22">
     <title>2026-04-30: activity level 0/4</title>
   </rect>
-  <text x="380" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">May</text>
+  <text x="380" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">May</text>
   <rect x="380" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:162ms" opacity=".22">
     <title>2026-05-01: activity level 0/4</title>
   </rect>
@@ -507,7 +507,7 @@
   <rect x="470" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:207ms" opacity=".22">
     <title>2026-05-31: activity level 0/4</title>
   </rect>
-  <text x="470" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jun</text>
+  <text x="470" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jun</text>
   <rect x="470" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:207ms" opacity=".42">
     <title>2026-06-01: activity level 1/4</title>
   </rect>
@@ -598,7 +598,7 @@
   <rect x="542" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:243ms" opacity=".22">
     <title>2026-06-30: activity level 0/4</title>
   </rect>
-  <text x="542" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jul</text>
+  <text x="542" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jul</text>
   <rect x="542" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:243ms" opacity=".22">
     <title>2026-07-01: activity level 0/4</title>
   </rect>
@@ -692,7 +692,7 @@
   <rect x="614" y="194" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:279ms" opacity=".22">
     <title>2026-07-31: activity level 0/4</title>
   </rect>
-  <text x="614" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Aug</text>
+  <text x="614" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Aug</text>
   <rect x="614" y="211" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:279ms" opacity=".22">
     <title>2026-08-01: activity level 0/4</title>
   </rect>
@@ -786,7 +786,7 @@
   <rect x="704" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:324ms" opacity=".22">
     <title>2026-08-31: activity level 0/4</title>
   </rect>
-  <text x="704" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sep</text>
+  <text x="704" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sep</text>
   <rect x="704" y="143" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:324ms" opacity=".42">
     <title>2026-09-01: activity level 1/4</title>
   </rect>
@@ -877,7 +877,7 @@
   <rect x="776" y="160" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:360ms" opacity=".22">
     <title>2026-09-30: activity level 0/4</title>
   </rect>
-  <text x="776" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Oct</text>
+  <text x="776" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Oct</text>
   <rect x="776" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:360ms" opacity=".22">
     <title>2026-10-01: activity level 0/4</title>
   </rect>
@@ -971,7 +971,7 @@
   <rect x="848" y="211" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:396ms" opacity=".82">
     <title>2026-10-31: activity level 3/4</title>
   </rect>
-  <text x="866" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Nov</text>
+  <text x="866" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Nov</text>
   <rect x="866" y="109" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:405ms" opacity=".22">
     <title>2026-11-01: activity level 0/4</title>
   </rect>
@@ -1062,7 +1062,7 @@
   <rect x="938" y="126" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:441ms" opacity=".22">
     <title>2026-11-30: activity level 0/4</title>
   </rect>
-  <text x="938" y="101" fill="#D6DCE6" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Dec</text>
+  <text x="938" y="101" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Dec</text>
   <rect x="938" y="143" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:441ms" opacity=".22">
     <title>2026-12-01: activity level 0/4</title>
   </rect>
@@ -1126,53 +1126,53 @@
   <rect x="992" y="126" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:468ms" opacity=".42">
     <title>2026-12-21: activity level 1/4</title>
   </rect>
-  <text x="843" y="246" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">Less</text>
+  <text x="868" y="247" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">Less</text>
   <rect x="878" y="234" width="14" height="14" fill="#D6DCE6" rx="2" opacity=".22" />
   <rect x="896" y="234" width="14" height="14" fill="#F6B830" rx="2" opacity=".42" />
   <rect x="914" y="234" width="14" height="14" fill="#F6B830" rx="2" opacity=".62" />
   <rect x="932" y="234" width="14" height="14" fill="#F6B830" rx="2" opacity=".82" />
   <rect x="950" y="234" width="14" height="14" fill="#F6B830" rx="2" opacity="1" />
-  <text x="973" y="246" fill="#D6DCE6" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal">More</text>
+  <text x="973" y="247" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">More</text>
   <rect x="12" y="270" width="308" height="200" fill="#D6DCE6" stroke="#3F0F3B" rx="4" />
-  <text x="28" y="298" fill="#3F0F3B" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1">02   /   PUBLIC TOTALS</text>
+  <text x="28" y="298" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1" font-weight="bold">02   /   PUBLIC TOTALS</text>
   <rect x="328" y="270" width="268" height="200" fill="#D6DCE6" stroke="#3F0F3B" rx="4" />
-  <text x="344" y="298" fill="#3F0F3B" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1">03   /   STREAKS</text>
+  <text x="344" y="298" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1" font-weight="bold">03   /   STREAKS</text>
   <rect x="604" y="270" width="408" height="200" fill="#D6DCE6" stroke="#3F0F3B" rx="4" />
-  <text x="620" y="298" fill="#3F0F3B" font-size="13" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1">04   /   TOP LANGUAGES</text>
-  <text x="28" y="336" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Repositories</text>
+  <text x="620" y="298" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1" font-weight="bold">04   /   TOP LANGUAGES</text>
+  <text x="28" y="336" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Repositories</text>
   <text x="304" y="336" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">40</text>
   <rect x="28" y="346" width="276" height="1" fill="#3F0F3B" opacity=".2" />
-  <text x="28" y="373" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Stars</text>
+  <text x="28" y="373" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Stars</text>
   <text x="304" y="373" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">0</text>
   <rect x="28" y="383" width="276" height="1" fill="#3F0F3B" opacity=".2" />
-  <text x="28" y="410" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Forks</text>
+  <text x="28" y="410" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Forks</text>
   <text x="304" y="410" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">1</text>
   <rect x="28" y="420" width="276" height="1" fill="#3F0F3B" opacity=".2" />
-  <text x="28" y="447" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Year commits</text>
-  <text x="304" y="447" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">Unavailable</text>
-  <text x="344" y="332" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Current</text>
+  <text x="28" y="447" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Year commits</text>
+  <text x="304" y="447" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">Unavailable</text>
+  <text x="344" y="332" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Current</text>
   <text x="344" y="364" fill="#3F0F3B" font-size="27" font-family="Georgia, serif" font-style="italic">3 days</text>
-  <text x="344" y="410" fill="#3F0F3B" font-size="15" font-family="Arial, Helvetica, sans-serif" font-style="normal">Longest in window</text>
+  <text x="344" y="410" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Longest in window</text>
   <text x="344" y="442" fill="#3F0F3B" font-size="27" font-family="Georgia, serif" font-style="italic">6 days</text>
   <circle cx="672" cy="376" r="39" fill="none" stroke="#3F0F3B" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="41.176471 58.823529" stroke-dashoffset="0.000000" />
   <rect x="742" y="321" width="10" height="10" fill="#3F0F3B" />
-  <text x="760" y="331" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Python</text>
-  <text x="996" y="331" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">41.2%</text>
+  <text x="760" y="331" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">Python</text>
+  <text x="996" y="331" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">41.2%</text>
   <circle cx="672" cy="376" r="39" fill="none" stroke="#A66C29" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-41.176471" />
   <rect x="742" y="344" width="10" height="10" fill="#A66C29" />
-  <text x="760" y="354" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">HTML</text>
-  <text x="996" y="354" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
+  <text x="760" y="354" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">HTML</text>
+  <text x="996" y="354" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
   <circle cx="672" cy="376" r="39" fill="none" stroke="#596E96" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-55.882353" />
   <rect x="742" y="367" width="10" height="10" fill="#596E96" />
-  <text x="760" y="377" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">JavaScript</text>
-  <text x="996" y="377" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
+  <text x="760" y="377" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">JavaScript</text>
+  <text x="996" y="377" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
   <circle cx="672" cy="376" r="39" fill="none" stroke="#926385" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-70.588235" />
   <rect x="742" y="390" width="10" height="10" fill="#926385" />
-  <text x="760" y="400" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jupyter Notebook</text>
-  <text x="996" y="400" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
+  <text x="760" y="400" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jupyter Notebook</text>
+  <text x="996" y="400" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
   <circle cx="672" cy="376" r="39" fill="none" stroke="#62766A" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-85.294118" />
   <rect x="742" y="413" width="10" height="10" fill="#62766A" />
-  <text x="760" y="423" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal">Other</text>
-  <text x="996" y="423" fill="#3F0F3B" font-size="14" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
-  <text x="620" y="453" fill="#3F0F3B" font-size="12" font-family="Arial, Helvetica, sans-serif" font-style="normal">By classified non-fork repo count</text>
+  <text x="760" y="423" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">Other</text>
+  <text x="996" y="423" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
+  <text x="620" y="453" fill="#3F0F3B" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">By classified non-fork repo count</text>
 </svg>

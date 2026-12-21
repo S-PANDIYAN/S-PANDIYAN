@@ -1,2 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="116" viewBox="0 0 320 116" role="img" aria-label="SciQ-Assist: Answers questions about research papers.">
-<rect width="320" height="116" rx="6" fill="#3F0F3B"/><g stroke="#F6B830" fill="none" stroke-width="2" stroke-linejoin="round"><path d="M21 24q7-2 12 2 6-4 13-2v21q-7-2-13 2-6-4-12-2zM33 26v21M24 31l5 1m8 0 5-1"/></g><text x="58" y="46" fill="#D6DCE6" font-family="Georgia,serif" font-size="25">SciQ-Assist</text><path d="M20 64h280" stroke="#D6DCE6" opacity=".25"/><text x="20" y="92" fill="#D6DCE6" font-family="Arial,sans-serif" font-size="15">Answers questions about research papers.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="148" viewBox="0 0 320 148" role="img" aria-labelledby="title desc">
+  <title id="title">03. SciQ-Assist</title>
+  <desc id="desc">Answers questions about research papers.</desc>
+  <rect width="320" height="148" fill="#D6DCE6"/>
+  <g fill="#3F0F3B" font-family="Arial, sans-serif">
+    <text x="20" y="31" font-size="18" font-weight="bold">03</text>
+    <path d="M54 25.5H300" stroke="#3F0F3B" stroke-opacity=".35"/>
+    <text x="20" y="76" font-family="Georgia, serif" font-size="30">SciQ-Assist</text>
+    <text x="20" y="106" font-size="19">Answers questions about<tspan x="20" y="129">research papers.</tspan></text>
+  </g>
+</svg>

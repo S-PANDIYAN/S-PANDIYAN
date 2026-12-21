@@ -13,6 +13,7 @@ from xml.etree import ElementTree as ET
 USER = 'S-PANDIYAN'
 DAY = timedelta(days=1)
 PAPER, PLUM, GOLD = '#D6DCE6', '#3F0F3B', '#F6B830'
+LIGHT = '#FFF9F1'
 OUTPUT = Path(__file__).with_name('editorial-body.svg')
 
 
@@ -94,12 +95,13 @@ def render(start, end, days, commits, totals, langs):
 }'''
     rect(0, 0, 1024, 482, PAPER)
     text(12, 32, 'GitHub Stats', 28, italic=True)
-    text(1012, 30, f'{start:%d %b %Y}  /  {end:%d %b %Y}', 13, **{'text-anchor': 'end'})
+    text(1012, 30, f'{start:%d %b %Y}  /  {end:%d %b %Y}', 17, **{'text-anchor': 'end'})
     rect(0, 48, 1024, 210, PLUM, rx='4')
-    text(16, 74, '01   /   CONTRIBUTION CALENDAR', 13, GOLD, **{'letter-spacing': '1'})
-    text(1008, 74, '@' + USER, 13, PAPER, **{'text-anchor': 'end'})
+    heading = {'letter-spacing': '1', 'font-weight': 'bold'}
+    text(16, 74, '01   /   CONTRIBUTION CALENDAR', 17, GOLD, **heading)
+    text(1008, 74, '@' + USER, 17, LIGHT, **{'text-anchor': 'end'})
     for row, label in enumerate(('Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat')):
-        text(16, 121+row*17, label, 13, PAPER)
+        text(12, 122+row*17, label, 16, LIGHT)
     first = start - DAY*((start.weekday()+1) % 7)
     current = longest = run = 0
     for i in range((end-start).days+1):
@@ -107,7 +109,7 @@ def render(start, end, days, commits, totals, langs):
         col, row = divmod((d-first).days, 7)
         x = 56+18*col
         if d.day == 1 or (d == start and (d+14*DAY).month == d.month):
-            text(min(x, 990), 101, d.strftime('%b'), 14, PAPER)
+            text(min(x, 982), 101, d.strftime('%b'), 16, LIGHT)
         level = days.get(d)
         run = run+1 if level else 0
         longest = max(longest, run)
@@ -118,28 +120,28 @@ def render(start, end, days, commits, totals, langs):
                     opacity='.09' if level is None else ['.22', '.42', '.62', '.82', '1'][level])
         ET.SubElement(cell, 'title').text = f'{d}: ' + ('unavailable' if level is None else f'activity level {level}/4')
     if days:
-        text(843, 246, 'Less', 13, PAPER)
+        text(868, 247, 'Less', 16, LIGHT, **{'text-anchor': 'end'})
         for i, opacity in enumerate(['.22', '.42', '.62', '.82', '1']):
             rect(878+i*18, 234, 14, 14, GOLD if i else PAPER, rx='2', opacity=opacity)
-        text(973, 246, 'More', 13, PAPER)
+        text(973, 247, 'More', 16, LIGHT)
     else:
-        text(16, 246, 'Calendar unavailable', 13, PAPER)
+        text(16, 247, 'Calendar unavailable', 16, LIGHT)
 
     for x, width, title in [(12, 308, '02   /   PUBLIC TOTALS'), (328, 268, '03   /   STREAKS'),
                             (604, 408, '04   /   TOP LANGUAGES')]:
         rect(x, 270, width, 200, PAPER, stroke=PLUM, rx='4')
-        text(x+16, 298, title, 13, **{'letter-spacing': '1'})
+        text(x+16, 298, title, 17, **heading)
 
     for i, (label, value) in enumerate(zip(('Repositories', 'Stars', 'Forks', 'Year commits'), (*totals, commits))):
         y = 336+i*37
-        text(28, y, label, 15)
-        text(304, y, 'Unavailable' if value is None else f'{value:,}', 14 if value is None else 22,
+        text(28, y, label, 18)
+        text(304, y, 'Unavailable' if value is None else f'{value:,}', 17 if value is None else 22,
              **{'text-anchor': 'end'})
         if i < 3:
             rect(28, y+10, 276, 1, PLUM, opacity='.2')
     for i, (label, value) in enumerate([('Current', current), ('Longest in window', longest)]):
         y = 332+i*78
-        text(344, y, label, 15)
+        text(344, y, label, 18)
         text(344, y+32, ('Unavailable' if not days else f'{value} day' + ('' if value == 1 else 's')),
              20 if not days else 27, italic=True)
 
@@ -158,11 +160,11 @@ def render(start, end, days, commits, totals, langs):
             offset += pct
             y = 331+i*23
             rect(742, y-10, 10, 10, color)
-            text(760, y, label, 14)
-            text(996, y, f'{pct:.1f}%', 14, **{'text-anchor': 'end'})
+            text(760, y, label, 17)
+            text(996, y, f'{pct:.1f}%', 17, **{'text-anchor': 'end'})
     else:
-        text(620, 376, 'Unavailable' if langs is None else 'No classified repositories', 14)
-    text(620, 453, 'By classified non-fork repo count', 12)
+        text(620, 376, 'Unavailable' if langs is None else 'No classified repositories', 17)
+    text(620, 453, 'By classified non-fork repo count', 16)
     ET.indent(svg)
     return ET.tostring(svg, encoding='unicode') + '\n'
 

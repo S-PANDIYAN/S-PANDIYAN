@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="88" viewBox="0 0 1024 88" role="img" aria-labelledby="title">
+  <title id="title">Selected projects</title>
+  <rect width="1024" height="88" fill="#D6DCE6"/>
+  <text x="21" y="60" fill="#3F0F3B" font-family="Georgia, serif" font-size="44">Selected projects</text>
+  <path d="M21 79.5H1003" stroke="#3F0F3B" stroke-opacity=".55"/>
+</svg>

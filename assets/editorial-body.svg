@@ -1149,30 +1149,30 @@
   <text x="304" y="410" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">1</text>
   <rect x="28" y="420" width="276" height="1" fill="#3F0F3B" opacity=".2" />
   <text x="28" y="447" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Year commits</text>
-  <text x="304" y="447" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">88</text>
+  <text x="304" y="447" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">89</text>
   <text x="344" y="332" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Current</text>
   <text x="344" y="364" fill="#3F0F3B" font-size="27" font-family="Georgia, serif" font-style="italic">5 days</text>
   <text x="344" y="410" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Longest in window</text>
   <text x="344" y="442" fill="#3F0F3B" font-size="27" font-family="Georgia, serif" font-style="italic">6 days</text>
-  <circle cx="672" cy="376" r="39" fill="none" stroke="#3F0F3B" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="41.176471 58.823529" stroke-dashoffset="0.000000" />
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#3F0F3B" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="42.857143 57.142857" stroke-dashoffset="0.000000" />
   <rect x="742" y="321" width="10" height="10" fill="#3F0F3B" />
   <text x="760" y="331" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">Python</text>
-  <text x="996" y="331" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">41.2%</text>
-  <circle cx="672" cy="376" r="39" fill="none" stroke="#A66C29" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-41.176471" />
+  <text x="996" y="331" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">42.9%</text>
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#A66C29" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.285714 85.714286" stroke-dashoffset="-42.857143" />
   <rect x="742" y="344" width="10" height="10" fill="#A66C29" />
   <text x="760" y="354" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">HTML</text>
-  <text x="996" y="354" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
-  <circle cx="672" cy="376" r="39" fill="none" stroke="#596E96" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-55.882353" />
+  <text x="996" y="354" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.3%</text>
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#596E96" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.285714 85.714286" stroke-dashoffset="-57.142857" />
   <rect x="742" y="367" width="10" height="10" fill="#596E96" />
   <text x="760" y="377" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">JavaScript</text>
-  <text x="996" y="377" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
-  <circle cx="672" cy="376" r="39" fill="none" stroke="#926385" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-70.588235" />
+  <text x="996" y="377" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.3%</text>
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#926385" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.285714 85.714286" stroke-dashoffset="-71.428571" />
   <rect x="742" y="390" width="10" height="10" fill="#926385" />
   <text x="760" y="400" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">Jupyter Notebook</text>
-  <text x="996" y="400" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
-  <circle cx="672" cy="376" r="39" fill="none" stroke="#62766A" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.705882 85.294118" stroke-dashoffset="-85.294118" />
+  <text x="996" y="400" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.3%</text>
+  <circle cx="672" cy="376" r="39" fill="none" stroke="#62766A" pathLength="100" transform="rotate(-90 672 376)" stroke-width="13" stroke-dasharray="14.285714 85.714286" stroke-dashoffset="-85.714286" />
   <rect x="742" y="413" width="10" height="10" fill="#62766A" />
   <text x="760" y="423" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal">Other</text>
-  <text x="996" y="423" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.7%</text>
+  <text x="996" y="423" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">14.3%</text>
   <text x="620" y="453" fill="#3F0F3B" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">By classified non-fork repo count</text>
 </svg>

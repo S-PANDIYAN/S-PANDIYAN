@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="482" viewBox="0 0 1024 482" role="img" aria-labelledby="title desc">
   <title id="title">Pandiyan S | GitHub Stats</title>
-  <desc id="desc">GitHub contribution year: 2025-12-24 to 2026-12-23. Languages ranked by primary language across owned public non-fork repositories.</desc>
+  <desc id="desc">GitHub contribution year: 2025-12-25 to 2026-12-24. Languages ranked by primary language across owned public non-fork repositories.</desc>
   <style>
 @media (prefers-reduced-motion: no-preference) {
   @keyframes reveal { from { opacity: 0 } }
@@ -8,7 +8,7 @@
 }</style>
   <rect x="0" y="0" width="1024" height="482" fill="#D6DCE6" />
   <text x="12" y="32" fill="#3F0F3B" font-size="28" font-family="Georgia, serif" font-style="italic">GitHub Stats</text>
-  <text x="1012" y="30" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">24 Dec 2025  /  23 Dec 2026</text>
+  <text x="1012" y="30" fill="#3F0F3B" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">25 Dec 2025  /  24 Dec 2026</text>
   <rect x="0" y="48" width="1024" height="210" fill="#3F0F3B" rx="4" />
   <text x="16" y="74" fill="#F6B830" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" letter-spacing="1" font-weight="bold">01   /   CONTRIBUTION CALENDAR</text>
   <text x="1008" y="74" fill="#FFF9F1" font-size="17" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">@S-PANDIYAN</text>
@@ -19,9 +19,6 @@
   <text x="12" y="190" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Thu</text>
   <text x="12" y="207" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Fri</text>
   <text x="12" y="224" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal">Sat</text>
-  <rect x="56" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:0ms" opacity=".42">
-    <title>2025-12-24: activity level 1/4</title>
-  </rect>
   <rect x="56" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:0ms" opacity=".22">
     <title>2025-12-25: activity level 0/4</title>
   </rect>
@@ -1126,6 +1123,9 @@
   <rect x="992" y="160" width="15" height="15" fill="#F6B830" rx="2" class="day" style="--delay:468ms" opacity=".42">
     <title>2026-12-23: activity level 1/4</title>
   </rect>
+  <rect x="992" y="177" width="15" height="15" fill="#D6DCE6" rx="2" class="day" style="--delay:468ms" opacity=".22">
+    <title>2026-12-24: activity level 0/4</title>
+  </rect>
   <text x="868" y="247" fill="#FFF9F1" font-size="16" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">Less</text>
   <rect x="878" y="234" width="14" height="14" fill="#D6DCE6" rx="2" opacity=".22" />
   <rect x="896" y="234" width="14" height="14" fill="#F6B830" rx="2" opacity=".42" />
@@ -1149,7 +1149,7 @@
   <text x="304" y="410" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">1</text>
   <rect x="28" y="420" width="276" height="1" fill="#3F0F3B" opacity=".2" />
   <text x="28" y="447" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Year commits</text>
-  <text x="304" y="447" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">89</text>
+  <text x="304" y="447" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">88</text>
   <text x="344" y="332" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Current</text>
   <text x="344" y="364" fill="#3F0F3B" font-size="27" font-family="Georgia, serif" font-style="italic">5 days</text>
   <text x="344" y="410" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Longest in window</text>

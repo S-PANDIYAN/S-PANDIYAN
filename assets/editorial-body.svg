@@ -1149,7 +1149,7 @@
   <text x="304" y="410" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">1</text>
   <rect x="28" y="420" width="276" height="1" fill="#3F0F3B" opacity=".2" />
   <text x="28" y="447" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Year commits</text>
-  <text x="304" y="447" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">86</text>
+  <text x="304" y="447" fill="#3F0F3B" font-size="22" font-family="Arial, Helvetica, sans-serif" font-style="normal" text-anchor="end">88</text>
   <text x="344" y="332" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Current</text>
   <text x="344" y="364" fill="#3F0F3B" font-size="27" font-family="Georgia, serif" font-style="italic">1 day</text>
   <text x="344" y="410" fill="#3F0F3B" font-size="18" font-family="Arial, Helvetica, sans-serif" font-style="normal">Longest in window</text>
